@@ -2,7 +2,6 @@
 import { useState, useEffect } from 'react'
 import { BookOpen, Plus, Layers, Pencil, Trash2, ChevronLeft, ChevronRight } from 'lucide-react'
 import './App.css'
-import WebApp from '@twa-dev/sdk'
 
 type Card = {
   id: string
@@ -43,11 +42,7 @@ const emptyCard = {
   example: ''
 }
 
-function App() {
-    useEffect(() => {
-    WebApp.ready()
-    WebApp.expand()
-  }, [])
+function App() { 
   const [cards, setCards] = useState<Card[]>(() => {
     try {
       const saved = localStorage.getItem('wortschatz-cards')
