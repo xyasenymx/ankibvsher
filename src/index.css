@@ -1,0 +1,34 @@
+
+:root {
+  font-family: Inter, system-ui, sans-serif;
+  color: #e3e7e2;
+  background: #151915;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+button, input, textarea {
+  font-family: inherit;
+}
+
+button:focus-visible {
+  outline: 2px solid #a8c99e;
+  outline-offset: 3px;
+}
+
+::selection {
+  background: #a8c99e;
+  color: #151915;
+}
